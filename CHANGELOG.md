@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.19+ravensorb.1] - 2026-12-22
+
+Fork of 0.1.19 (github.com/ravensorb/litellm-mysubs).
+
+### Changed
+
+- **Codex client version 0.172.0** (was 0.159.0), the value pi-catalog 19.8.9 pins. The
+  backend gates the catalog on it: at 0.159.0 a `pro` account lists 8 models, at 0.172.0 it
+  adds `gpt-6.2-sol`, `gpt-6.2-astra` and `gpt-6.3-astra`. A probe turn on each was served.
+  The line no longer carries an `omp=` value anchor, because the other anchors stay at 18.8.6.
+
 ## [0.1.19] - 2026-10-09
 
 omp 18.8.6. Of the 39 upstream declarations that changed since 18.4.4, 18 are ported and

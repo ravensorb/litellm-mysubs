@@ -154,8 +154,12 @@ ORIGINATOR: Final = "omp"
 #: omp 18.4.4 raised it to 0.159.0: the gate ignores a model's own
 #: `minimal_client_version` — GPT-6.1 Sol declares 0.153.0, yet `/models` omits it at
 #: 0.155.1 and lists it at 0.159.0 (pi-catalog `wire/codex.ts`).
-# omp= wire/codex.ts :: CODEX_CLIENT_VERSION = "0.159.0"
-CLIENT_VERSION: Final = "0.159.0"
+#:
+#: ravensorb fork: 0.172.0, the value pi-catalog 19.8.9 pins, ahead of the 18.8.6 the other
+#: anchors are locked to — so this line carries no `omp=` value anchor. Measured against a
+#: `pro` account on 2026-12-22: 0.159.0 lists 8 models; 0.172.0 (and 0.179.0) add
+#: gpt-6.2-sol, gpt-6.2-astra and gpt-6.3-astra, and a probe turn on each is served.
+CLIENT_VERSION: Final = "0.172.0"
 
 # omp: wire/codex.ts :: OPENAI_HEADER_VALUES
 BETA_RESPONSES: Final = "responses=experimental"
